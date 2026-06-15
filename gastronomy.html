@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гастрономія Казахстану</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">Казахстан</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Відкрити меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        
+        <nav class="nav-menu" id="navMenu">
+            <ul>
+                <li><a href="index.html">Історія</a></li>
+                <li><a href="gastronomy.html" class="active">Гастрономія</a></li>
+                <li><a href="culture.html">Культура</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <h1 class="page-title">Гастрономія Казахстану</h1>
+
+        <section class="info-cards">
+            
+            <div class="card">
+                <h2>Кухня кочівників</h2>
+                <p>Традиційна кухня Казахстану відображає кочовий спосіб життя народу. Основою раціону завжди було м'ясо (переважно конина та баранина) та різноманітні кисломолочні продукти. Страви готувалися так, щоб їх було зручно брати в дорогу та зберігати протягом тривалого часу в суворих степових умовах.</p>
+                <p>Кочова культура сформувала унікальні способи в'ялення, копчення та сушіння м'яса, що надає національним стравам неповторного смаку, який зберігся і до сьогодні.</p>
+            </div>
+
+            <div class="card">
+                <h2>Популярні страви</h2>
+                <p>Найвідомішою національною стравою є бешбармак, назва якого перекладається як «п'ять пальців», адже традиційно його їдять руками. Він складається з відвареного м'яса та великих шматків тонко розкатаного тіста, які поливаються насиченим цибулевим бульйоном — туздиком.</p>
+                <p>Також дуже популярні баурсаки (круглі або квадратні шматочки дріжджового тіста, смажені у фритюрі), курт (сухий солоний сир) та кази (традиційна домашня ковбаса з конини).</p>
+            </div>
+
+            <div class="card">
+                <h2>Чайна церемонія</h2>
+                <p>Чай має особливе значення в казахській культурі. Його п'ють протягом всього дня, часто з молоком або вершками. Чайна церемонія — це спосіб продемонструвати глибоку гостинність та повагу до гостей дому.</p>
+                <p>До чаю традиційно подають гарячі баурсаки, сухофрукти, горіхи та національні солодощі. Господиня дому завжди наливає чай потроху, щоб він не встигав вихолонути, показуючи цим свою турботу про гостя.</p>
+                <a href="#" class="btn-more">Дізнатися рецепти &rarr;</a>
+            </div>
+
+        </section>
+
+        <section class="gallery-section">
+            <h2 class="gallery-title">Фотогалерея страв</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="img/11.jpg" alt="М'ясо на грилі"></div>
+                <div class="gallery-item"><img src="img/22.jpg" alt="Шашлик"></div>
+                <div class="gallery-item"><img src="img/33.jpg" alt="Плов"></div>
+                <div class="gallery-item"><img src="img/44.jpg" alt="Асорті страв"></div>
+                <div class="gallery-item"><img src="img/55.jpg" alt="Казахський плов"></div>
+                <div class="gallery-item"><img src="img/66.jpg" alt="Бешбармак"></div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>Розробник: Студент веб-розробки</p>
+        <p>Email: <a href="mailto:developer@example.com">developer@example.com</a></p>
+        <p>2026 Казахстан - Інформаційний сайт</p>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navMenu.classList.toggle('open');
+        });
+    </script>
+</body>
+</html>

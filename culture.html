@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Культура Казахстану</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка сайту -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">Казахстан</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Відкрити меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <nav class="nav-menu" id="navMenu">
+            <ul>
+                <li><a href="index.html">Історія</a></li>
+                <li><a href="gastronomy.html">Гастрономія</a></li>
+                <li><a href="culture.html" class="active">Культура</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Основний контент -->
+    <main class="main-content">
+        <h1 class="page-title">Культура Казахстану</h1>
+
+        <!-- 1. Традиції та звичаї -->
+        <div class="card culture-main-card">
+            <h2>Традиції та звичаї</h2>
+            <p>Казахська культура глибоко вкорінена в кочовому способі життя, який формувався протягом століть. Повага до старших, гостинність та родинні зв'язки є фундаментальними цінностями казахського суспільства.</p>
+            <p>Традиційне житло казахів - юрта - є символом кочового життя. Це портативна конструкція, яку можна швидко зібрати та розібрати. Юрта не лише забезпечувала притулок, але й відображала соціальний статус та багатство родини.</p>
+        </div>
+
+        <!-- 2. Культурні елементи (Дві картки в ряд) -->
+        <h2 class="section-subtitle">Культурні елементи</h2>
+        <section class="culture-elements-grid">
+            <div class="card element-card">
+                <div class="card-icon-title">
+                    <span class="icon-music">🎵</span>
+                    <h3>Музика та інструменти</h3>
+                </div>
+                <p>Казахська народна музика має багату традицію. Домбра - двострунний інструмент, є символом казахської культури. Кобиз - смичковий інструмент, що використовувався шаманами.</p>
+            </div>
+
+            <div class="card element-card">
+                <div class="card-icon-title">
+                    <span class="icon-heart">💙</span>
+                    <h3>Національний одяг</h3>
+                </div>
+                <p>Традиційний казахський одяг відображає кочовий спосіб життя. Чоловіки носили чапани (довгі халати) та тюбетейки. Жінки прикрашали себе срібними прикрасами.</p>
+            </div>
+        </section>
+
+        <!-- 3. Свята та фестивалі (З двома кнопками) -->
+        <div class="card culture-main-card">
+            <h2>Свята та фестивалі</h2>
+            <p>Науриз - казахський Новий рік, який відзначається 21-22 березня під час весняного рівнодення. Це найважливіше свято в казахській культурі, що символізує оновлення природи та початок нового циклу життя.</p>
+            <p>Під час Науризу готують традиційну страву науриз-коже з семи інгредієнтів, що символізують сім елементів життя. Люди відвідують родичів та друзів, дарують подарунки та беруть участь у різноманітних культурних заходах.</p>
+            <div class="buttons-group">
+                <a href="#" class="btn-primary">Календар свят</a>
+                <a href="#" class="btn-secondary">Фестивалі</a>
+            </div>
+        </div>
+
+        <!-- 4. Декоративно-прикладне мистецтво -->
+        <div class="card culture-main-card">
+            <h2>Декоративно-прикладне мистецтво</h2>
+            <p>Казахське декоративне мистецтво відоме своїми складними орнаментами та візерунками. Килимарство, вишивка та ювелірна справа є традиційними ремеслами, що передаються з покоління в покоління.</p>
+            <p>Особливе місце займають сирмаки (войлочні килими) та текемети, що прикрашають юрти. Кожен орнамент має своє значення та символіку, що розповідає про історію та вірування казахського народу.</p>
+        </div>
+<!-- Фотогалерея культури -->
+        <section class="gallery-section">
+            <h2 class="gallery-title">Фотогалерея культури</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="img/31.jpg" alt="Одяг"></div>
+                <div class="gallery-item"><img src="img/32.jpg" alt="Посуд"></div>
+                <div class="gallery-item"><img src="img/30.jpg" alt="Степ"></div>
+                <div class="gallery-item"><img src="img/35.jpg" alt="Дівчина"></div>
+                <div class="gallery-item"><img src="img/34.jpg" alt="Архітектура"></div>
+                <div class="gallery-item"><img src="img/36.jpg" alt="Юрти"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Підвал -->
+    <footer class="site-footer">
+        <p>Розробник: Студент веб-розробки</p>
+        <p>Email: <a href="mailto:developer@example.com">developer@example.com</a></p>
+        <p>2026 Казахстан - Інформаційний сайт</p>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navMenu.classList.toggle('open');
+        });
+    </script>
+</body>
+</html>

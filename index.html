@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт про Казахстан</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style vss.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">Казахстан</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Відкрити меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        
+        <nav class="nav-menu" id="navMenu">
+            <ul>
+                <li><a href="index.html">Історія</a></li>
+                <li><a href="gastronomy.html">Гастрономія</a></li>
+                <li><a href="culture.html">Культура</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <h1 class="page-title">Історія Казахстану</h1>
+
+        <section class="info-cards">
+            
+            <div class="card">
+                <h2>Давня історія</h2>
+                <p>Казахстан має багату історію, що налічує тисячі років. Території сучасного Казахстану були заселені ще з кам'яного віку. Тут проходив знаменитий Великий шовковий шлях, який з'єднував Схід і Захід, сприяючи розвитку торгівлі та культурному обміну.</p>
+                <p>У різні періоди ці землі населяли кочові племена, включаючи скіфів, сарматів та гунів. У середньовіччі тут існували потужні тюркські каганати, які відіграли важливу роль у формуванні казахської ідентичності.</p>
+            </div>
+
+            <div class="card">
+                <h2>Казахське ханство</h2>
+                <p>У XV столітті було засноване Казахське ханство, яке стало основою сучасної казахської нації. Ханство поділялося на три жузи (Старший, Середній та Молодший), кожен з яких мав свою територію та традиції.</p>
+                <p>Казахи були кочівниками, які вели традиційний спосіб життя, пересуваючись зі своїми стадами по степах. Цей спосіб життя сформував унікальну культуру та звичаї казахського народу.</p>
+            </div>
+
+            <div class="card">
+                <h2>Сучасний період</h2>
+                <p>Після розпаду Радянського Союзу в 1991 році Казахстан здобув незалежність. Країна швидко розвивається, використовуючи свої багаті природні ресурси, включаючи нафту, газ та мінерали.</p>
+                <p>Сьогодні Казахстан є найбільшою країною Центральної Азії та дев'ятою за площею у світі. Столиця Астана стала символом модернізації країни з її футуристичною архітектурою.</p>
+                <a href="history.html" class="btn-more">Дізнатися більше &rarr;</a>
+            </div>
+
+        </section>
+
+        <section class="gallery-section">
+            <h2 class="gallery-title">Фотогалерея</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="img/1.jpg" alt="Коні в степу біля гір"></div>
+                <div class="gallery-item"><img src="img/2.jpg" alt="Краєвид на гори"></div>
+                <div class="gallery-item"><img src="img/3.jpg" alt="Мечеть та пам'ятник"></div>
+                <div class="gallery-item"><img src="img/4.jpg" alt="Шимкент фортеця"></div>
+                <div class="gallery-item"><img src="img/5.jpg" alt="Селище на заході сонця"></div>
+                <div class="gallery-item"><img src="img/6.jpg" alt="Казахстан пейзаж"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Розробник: Студент веб-розробки</p>
+        <p>Email: <a href="mailto:developer@example.com">developer@example.com</a></p>
+        <p>2026 Казахстан - Інформаційний сайт</p>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navMenu.classList.toggle('open');
+        });
+    </script>
+</body>
+</html>
